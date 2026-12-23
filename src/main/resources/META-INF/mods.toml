@@ -6,7 +6,7 @@ license="AGPL-3.0-or-later"
 modId="${modId}"
 version="${modVersion}"
 displayName="${modName}"
-authors="Better Content"
+authors="Good Content"
 description='''Samples direct Immersive Weathering endpoints for chunks returning after unloaded game time.'''
 
 [[dependencies.${modId}]]
