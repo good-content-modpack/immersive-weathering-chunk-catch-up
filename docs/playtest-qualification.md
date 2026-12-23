@@ -1,4 +1,4 @@
-# Better Weathering Offline Progress — playtest qualification inventory
+# Immersive Weathering: Chunk Catch-Up — playtest qualification inventory
 
 **Status: source inventory / proposed acceptance, not execution evidence.** This checkout has not been shown to match the mod binary in the build-69 candidate; compare the staged jar's identity and provenance before attributing these source checks to the candidate. No tests, builds, native servers, or pack runs were executed for this inventory. The friends' shared Lineage world has not started.
 
