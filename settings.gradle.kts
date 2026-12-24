@@ -16,5 +16,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "better-weathering-offline-progress"
+rootProject.name = "immersive-weathering-chunk-catch-up"
 

@@ -10,7 +10,7 @@ val modId = property("mod_id") as String
 val modName = property("mod_name") as String
 val modVersion = property("mod_version") as String
 
-group = "com.bettercontent"
+group = "com.goodcontent"
 version = modVersion
 
 base { archivesName.set(property("artifact_name") as String) }
@@ -107,6 +107,6 @@ tasks.register("verifyFull") {
 tasks.withType<JavaCompile>().configureEach { options.release.set(17) }
 
 mixin {
-    add(sourceSets.main.get(), "better_weathering_offline_progress.refmap.json")
-    config("better_weathering_offline_progress.mixins.json")
+    add(sourceSets.main.get(), "weathering_chunk_catchup.refmap.json")
+    config("weathering_chunk_catchup.mixins.json")
 }
